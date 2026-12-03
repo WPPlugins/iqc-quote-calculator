@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "iqc-quote-calculator/calculator",
+	"title": "Quote Calculator",
+	"category": "widgets",
+	"icon": "calculator",
+	"description": "Show one of your InstantQuoteCalculator.com calculators.",
+	"keywords": [ "quote", "pricing", "estimate", "calculator" ],
+	"textdomain": "iqc-quote-calculator",
+	"attributes": {
+		"calculatorId": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "iqcquote-block-editor"
+}

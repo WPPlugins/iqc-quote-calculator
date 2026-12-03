@@ -1,0 +1,127 @@
+/* InstantQuoteCalculator.com: admin screens and dashboard widget. */
+
+.iqcquote-wrap .iqcquote-table {
+	margin-top: 12px;
+}
+
+.iqcquote-wrap .iqcquote-col-status {
+	width: 110px;
+}
+
+.iqcquote-wrap .iqcquote-col-date {
+	width: 170px;
+}
+
+.iqcquote-wrap .iqcquote-col-shortcode {
+	width: 44%;
+}
+
+.iqcquote-wrap .iqcquote-shortcode {
+	width: calc(100% - 70px);
+	max-width: 420px;
+	font-size: 12px;
+	background: #fff;
+}
+
+.iqcquote-wrap .iqcquote-quote-number {
+	margin-left: 6px;
+	color: #646970;
+}
+
+.iqcquote-status {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	background: #f0f0f1;
+	color: #50575e;
+	font-size: 12px;
+	line-height: 1.6;
+}
+
+.iqcquote-status-live,
+.iqcquote-status-won {
+	background: #edfaef;
+	color: #005c12;
+}
+
+.iqcquote-status-new {
+	background: #f0f6fc;
+	color: #0a4b78;
+}
+
+.iqcquote-status-contacted {
+	background: #fcf9e8;
+	color: #674600;
+}
+
+.iqcquote-status-lost {
+	background: #fcf0f1;
+	color: #8a2424;
+}
+
+.iqcquote-empty {
+	max-width: 640px;
+	margin-top: 16px;
+	padding: 20px 24px;
+	border: 1px solid #c3c4c7;
+	background: #fff;
+}
+
+.iqcquote-empty h2 {
+	margin-top: 0;
+}
+
+.iqcquote-problem {
+	margin-top: 16px;
+	padding-bottom: 8px;
+}
+
+.iqcquote-inline-form {
+	display: inline-block;
+	margin: 0 6px 6px 0;
+}
+
+.iqcquote-buttons {
+	margin-top: 8px;
+}
+
+.iqcquote-steps {
+	max-width: 640px;
+}
+
+.iqcquote-after-table {
+	color: #646970;
+}
+
+/* Dashboard widget. */
+
+.iqcquote-latest {
+	margin: 0;
+}
+
+.iqcquote-latest li {
+	margin: 0;
+	padding: 8px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.iqcquote-latest-main {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.iqcquote-latest-total {
+	white-space: nowrap;
+	font-weight: 600;
+}
+
+.iqcquote-latest-meta {
+	display: block;
+	color: #646970;
+	font-size: 12px;
+}
+
+.iqcquote-latest-all {
+	margin-bottom: 0;
+}
